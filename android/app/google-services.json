@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "876590730476",
+    "project_id": "signin-with-mobile-2110c",
+    "storage_bucket": "signin-with-mobile-2110c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876590730476:android:49760ace7157bf971da9c9",
+        "android_client_info": {
+          "package_name": "com.example.signin_with_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF5Y_RuoBov87k0m_vmp6oWqLsBcJQWXg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
